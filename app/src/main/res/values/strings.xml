@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mazda HUD Test V0.1</string>
+    <string name="safety_banner">CHỈ THỬ NGHIỆM KHI XE ĐỖ AN TOÀN (P) — Bấm Áp dụng để gửi lệnh</string>
+</resources>

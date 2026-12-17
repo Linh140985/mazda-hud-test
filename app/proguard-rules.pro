@@ -1,0 +1,2 @@
+-keep class com.syu.ipc.** { *; }
+-keep class com.mazdahud.test.** { *; }

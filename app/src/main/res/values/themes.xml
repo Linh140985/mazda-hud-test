@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MazdaHudTest" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#1F618D</item>
+        <item name="colorPrimaryVariant">#154360</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#27AE60</item>
+        <item name="android:windowBackground">#121619</item>
+    </style>
+</resources>
