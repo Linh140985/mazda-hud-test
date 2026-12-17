@@ -251,8 +251,7 @@ class MainActivity : AppCompatActivity() {
     private fun appendLog(level: String, message: String) {
         val ts = SimpleDateFormat("HH:mm:ss.SSS", Locale.US).format(Date())
         val line = "[$ts][$level] $message"
-        logBuffer.append(line).append("
-")
+        logBuffer.append(line).append("\n")
         logEntries.put(JSONObject().apply {
             put("time", ts)
             put("level", level)
